@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+bot_history.log
+.idea/
+config.py
